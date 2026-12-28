@@ -1,4 +1,583 @@
-<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="author" content="Bradley Hobbs"><meta name="description" content="Contact Bradley Hobbs about Hide Me Under Your Wings Lord."><title>Contact | Hide Me Under Your Wings Lord | Bradley Hobbs</title><style>:root{--bg:#f7f3ef;--panel:#152733;--fg:#3e3a35;--muted:#e1ddd6;--accent:#d8ae63}*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--fg);font-family:Georgia,serif;line-height:1.8;min-height:100vh;display:flex;flex-direction:column}header{padding:1rem clamp(1rem,5vw,4rem);background:var(--panel);border-bottom:1px solid var(--accent);display:flex;justify-content:space-between;align-items:center;gap:1rem;flex-wrap:wrap}header a{color:var(--fg);text-decoration:none}header .brand{font-weight:bold}header nav{display:flex;gap:1rem;flex-wrap:wrap;font:.9rem Arial,sans-serif}header nav a:hover{color:var(--accent)}main{width:min(850px,92%);margin:auto;padding:clamp(3rem,8vw,6rem) 0;flex:1}.eyebrow{font:700 .75rem Arial,sans-serif;letter-spacing:.16em;text-transform:uppercase;color:var(--accent)}h1{font-size:clamp(2.4rem,6vw,4rem);line-height:1.15;margin:.5rem 0 1rem}h2{font-size:1.5rem;color:var(--accent)}.sub{color:var(--muted);font-size:1.1rem}.panel{margin-top:2rem;padding:clamp(1.5rem,4vw,2.5rem);background:var(--panel);border:1px solid color-mix(in srgb,var(--accent) 40%,transparent);border-top:3px solid var(--accent)}.email{display:inline-block;margin:.5rem 0;padding:.9rem 1.25rem;border:1px solid var(--accent);color:var(--fg);text-decoration:none;overflow-wrap:anywhere}.email:hover{background:var(--accent);color:var(--bg)}footer{padding:1.5rem;text-align:center;background:var(--panel);border-top:1px solid var(--accent);color:var(--muted);font:.85rem Arial,sans-serif}a:focus-visible{outline:3px solid var(--accent);outline-offset:4px}@media(max-width:560px){header{align-items:flex-start}header nav{width:100%}}</style></head><body><header class="hero">
+<!doctype html><html lang="en"><head>
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+}
+
+:root{
+
+--cream:#f7f3ef;
+--gold:#d8ae63;
+--navy:#152733;
+--text:#494949;
+
+--shadow:
+0 10px 30px
+rgba(
+0,
+0,
+0,
+.18
+);
+
+}
+
+body{
+
+font-family:
+Georgia,
+serif;
+
+background:
+var(--cream);
+
+color:
+var(--text);
+
+overflow-x:hidden;
+
+}
+
+
+/* banner */
+
+.hero{
+
+line-height:0;
+
+}
+
+.heroBanner{
+
+width:100%;
+
+display:block;
+
+}
+
+
+/* button area */
+
+.buttonWrap{
+
+text-align:center;
+
+margin-top:18px;
+
+margin-bottom:10px;
+
+}
+
+.button{
+
+display:inline-block;
+
+padding:
+16px 36px;
+
+background:
+var(--gold);
+
+color:white;
+
+text-decoration:none;
+
+border-radius:50px;
+
+font-size:1rem;
+
+box-shadow:
+var(--shadow);
+
+transition:.4s;
+
+}
+
+.button:hover{
+
+transform:
+translateY(-5px);
+
+}
+
+
+/* welcome */
+
+.welcome{
+
+max-width:950px;
+
+margin:auto;
+
+padding:
+40px 35px 65px;
+
+text-align:center;
+
+line-height:2;
+
+font-size:1.2rem;
+
+opacity:1; transform:translateY(0); transition:none;
+
+}
+
+.welcome.show{
+
+opacity:1;
+
+transform:
+translateY(0);
+
+}
+
+
+/* line */
+
+.divider{
+
+width:120px;
+
+height:2px;
+
+background:
+var(--gold);
+
+margin:
+0 auto
+35px;
+
+opacity:.8;
+
+}
+
+
+/* footer */
+
+footer{
+
+background:
+var(--navy);
+
+color:white;
+
+text-align:center;
+
+padding:28px;
+
+}
+
+footer{
+
+background:var(--navy);
+
+color:white;
+
+text-align:center;
+
+padding:60px 30px;
+
+margin-top:70px;
+
+}
+
+.footer-container{
+
+max-width:900px;
+
+margin:auto;
+
+}
+
+.footer-container h3{
+
+font-size:2rem;
+
+margin-bottom:20px;
+
+color:var(--gold);
+
+}
+
+.footer-tagline{
+
+max-width:700px;
+
+margin:0 auto 25px;
+
+line-height:1.9;
+
+opacity:.9;
+
+}
+
+.footer-links{
+
+display:flex;
+
+justify-content:center;
+
+gap:20px;
+
+flex-wrap:wrap;
+
+margin:30px 0;
+
+}
+
+.footer-links a{
+
+color:white;
+
+text-decoration:none;
+
+transition:.3s;
+
+}
+
+.footer-links a:hover{
+
+color:var(--gold);
+
+}
+
+.footer-divider{
+
+border:none;
+
+height:1px;
+
+background:rgba(255,255,255,.15);
+
+max-width:220px;
+
+margin:35px auto;
+
+}
+
+.support-title{
+
+color:var(--gold);
+
+}
+
+.donation-buttons{
+
+display:flex;
+
+justify-content:center;
+
+gap:15px;
+
+flex-wrap:wrap;
+
+margin:30px 0;
+
+}
+
+.donate-btn{
+
+display:inline-block;
+
+padding:12px 24px;
+
+background:var(--gold);
+
+color:white;
+
+text-decoration:none;
+
+border-radius:50px;
+
+font-weight:bold;
+
+transition:.3s;
+
+}
+
+.donate-btn:hover{
+
+transform:translateY(-3px);
+
+}
+
+.copyright{
+
+opacity:.75;
+
+margin-top:20px;
+
+}
+
+
+/* mobile */
+
+@media(max-width:768px){
+
+.button{
+
+padding:
+14px 28px;
+
+font-size:.95rem;
+
+}
+
+.welcome{
+
+padding:
+35px 25px 55px;
+
+font-size:1.05rem;
+
+line-height:1.9;
+
+}
+
+.divider{
+
+margin-bottom:25px;
+
+width:80px;
+
+}
+
+}
+
+
+/* Main navigation directly beneath the book artwork */
+.site-nav{
+ display:flex;justify-content:center;align-items:center;gap:clamp(22px,4vw,54px);
+ width:100%;padding:17px 22px;background:var(--navy);
+ border-top:3px solid var(--gold);box-shadow:0 8px 22px rgba(0,0,0,.10);
+}
+.site-nav a{color:#fff;text-decoration:none;font-family:Georgia,serif;font-size:1rem;font-weight:bold;letter-spacing:.04em;padding:8px 3px;border-bottom:2px solid transparent;transition:.2s;}
+.site-nav a:hover,.site-nav a[aria-current="page"]{color:var(--gold);border-bottom-color:var(--gold);}
+@media(max-width:600px){.site-nav{gap:10px;padding:14px 8px;}.site-nav a{font-size:.88rem;padding:8px 5px;}}
+
+
+/* Shared navigation remains visible while readers scroll */
+.site-nav{
+ position:sticky;top:0;z-index:1000;
+ display:flex;justify-content:center;align-items:center;gap:clamp(24px,4vw,58px);
+ width:100%;min-height:58px;padding:12px 20px;
+ background:rgba(21,39,51,.97);
+ border-top:3px solid var(--gold);
+ box-shadow:0 7px 20px rgba(0,0,0,.14);
+}
+.site-nav a{
+ color:#fff;text-decoration:none;font-family:Georgia,serif;
+ font-size:1rem;font-weight:bold;letter-spacing:.04em;
+ padding:7px 4px;border-bottom:2px solid transparent;
+ transition:color .2s,border-color .2s;
+}
+.site-nav a:hover,.site-nav a[aria-current="page"]{
+ color:var(--gold);border-bottom-color:var(--gold);
+}
+@media(max-width:600px){
+ .site-nav{min-height:52px;gap:28px;padding:10px 14px;}
+ .site-nav a{font-size:.92rem;}
+}
+
+
+
+/* Desktop banner spacing: keep the artwork framed instead of touching the screen edges */
+@media(min-width:769px){
+ .hero{
+  width:calc(100% - 72px);
+  max-width:1280px;
+  margin:28px auto 0;
+  border-radius:14px;
+  overflow:hidden;
+  box-shadow:0 12px 34px rgba(0,0,0,.16);
+ }
+ .heroBanner{width:100%;}
+}
+
+@media(min-width:769px){.container,.welcome{width:calc(100% - 80px);max-width:1040px;margin-left:auto;margin-right:auto}.site-nav{width:calc(100% - 80px);max-width:1280px;margin:0 auto;border-radius:0 0 10px 10px}footer{width:calc(100% - 80px);max-width:1280px;margin:34px auto 24px;border-radius:12px;padding:20px 26px}}.site-nav{position:sticky;top:0;z-index:1000;display:flex;justify-content:center;align-items:center;flex-wrap:wrap;gap:clamp(16px,3vw,42px);min-height:56px;padding:10px 18px;background:rgba(21,39,51,.98);border-top:3px solid var(--gold);box-shadow:0 7px 20px rgba(0,0,0,.12)}.site-nav a{color:#fff;text-decoration:none;font-family:Georgia,serif;font-size:.96rem;font-weight:bold;letter-spacing:.03em;padding:6px 4px;border-bottom:2px solid transparent}.site-nav a:hover{color:var(--gold);border-bottom-color:var(--gold)}.page-heading{max-width:1040px;margin:34px auto 0;padding:26px 24px 10px;text-align:center}.page-heading h1{color:var(--navy);font-size:clamp(1.8rem,3.5vw,2.8rem);line-height:1.25}footer{background:var(--navy);color:#fff;text-align:center;padding:22px 24px;margin-top:34px}footer .page-nav{display:flex;justify-content:center;gap:14px;flex-wrap:wrap;margin:0 auto 14px}footer .page-nav a{color:#fff;text-decoration:none;padding:7px 14px;border:1px solid rgba(255,255,255,.28);border-radius:30px;font-size:.9rem}footer p{margin:0;font-size:.88rem;line-height:1.5;opacity:.88}@media(max-width:768px){.page-heading{margin:22px auto 0;padding:22px 18px 4px}footer{margin-top:28px;padding:20px 16px}}@media(max-width:600px){.site-nav{min-height:52px;gap:12px;padding:9px 8px}.site-nav a{font-size:.82rem;padding:6px 2px}.container,.welcome{width:calc(100% - 30px)}}
+.site-footer{background:var(--navy);color:#fff;text-align:center;padding:24px clamp(16px,3vw,34px);margin-top:34px}.site-footer .page-nav{display:flex;justify-content:center;gap:12px;flex-wrap:wrap;margin:0 auto 18px}.site-footer .page-nav a{color:#fff;text-decoration:none;padding:7px 14px;border:1px solid rgba(255,255,255,.3);border-radius:30px;font-size:.9rem}.site-footer .page-nav a:hover{background:rgba(255,255,255,.13)}.footer-support{max-width:760px;margin:0 auto}.footer-support h2{color:var(--gold);font-size:1.3rem;margin:0 0 8px}.footer-support p,.footer-thanks{font-size:.9rem;line-height:1.65;margin:8px auto;opacity:.92}.footer-donations{display:flex;justify-content:center;gap:10px;flex-wrap:wrap;margin:13px auto}.footer-donations a{display:inline-block;background:var(--gold);color:#fff;text-decoration:none;padding:8px 16px;border-radius:28px;font-size:.88rem;font-weight:bold}.footer-donations a:hover{filter:brightness(1.08)}.footer-copy{font-size:.84rem;line-height:1.5;margin:14px 0 0;opacity:.8}@media(min-width:769px){.site-footer{width:calc(100% - 80px);max-width:1280px;margin:34px auto 24px;border-radius:12px}}@media(max-width:600px){.site-footer{padding:22px 15px}.footer-support h2{font-size:1.18rem}.footer-support p,.footer-thanks{font-size:.84rem}.footer-donations a{font-size:.82rem;padding:8px 13px}}
+
+/* Banner and navigation form one continuous frame */
+.hero{
+  border-radius:14px 14px 0 0 !important;
+  overflow:hidden !important;
+  margin-bottom:0 !important;
+}
+.site-nav{
+  border-top:0 !important;
+  border-radius:0 0 10px 10px !important;
+  margin-top:0 !important;
+  box-shadow:0 8px 22px rgba(0,0,0,.14) !important;
+}
+@media(max-width:768px){
+  .hero{border-radius:12px 12px 0 0 !important;}
+  .site-nav{border-radius:0 0 8px 8px !important;}
+}
+
+
+/* Refined shared footer styling. Content and navigation remain unchanged. */
+.site-footer{
+  position:relative;
+  isolation:isolate;
+  overflow:hidden;
+  width:min(1280px,calc(100% - 72px));
+  margin:54px auto 28px !important;
+  padding:clamp(28px,4vw,48px) clamp(20px,4vw,46px) 24px !important;
+  color:#f8f4ec !important;
+  text-align:center;
+  background:linear-gradient(145deg,#1b3442 0%,#10232e 58%,#0c1b24 100%) !important;
+  border:1px solid rgba(216,174,99,.5);
+  border-top:4px solid var(--gold);
+  border-radius:0 0 16px 16px;
+  box-shadow:0 16px 38px rgba(0,0,0,.16);
+}
+.site-footer::before{
+  content:"";
+  position:absolute;
+  z-index:-1;
+  width:260px;height:260px;
+  top:-190px;left:50%;
+  transform:translateX(-50%);
+  border:1px solid rgba(216,174,99,.18);
+  border-radius:50%;
+  box-shadow:0 0 0 22px rgba(216,174,99,.035),0 0 0 44px rgba(216,174,99,.025);
+}
+.site-footer .page-nav{
+  display:flex;
+  justify-content:center;
+  align-items:center;
+  gap:12px;
+  flex-wrap:wrap;
+  margin:0 auto 30px !important;
+  padding-bottom:24px;
+  border-bottom:1px solid rgba(255,255,255,.16);
+}
+.site-footer .page-nav a{
+  display:inline-flex;
+  align-items:center;
+  justify-content:center;
+  min-height:40px;
+  padding:9px 18px !important;
+  color:#fff !important;
+  text-decoration:none;
+  border:1px solid rgba(216,174,99,.55) !important;
+  border-radius:30px !important;
+  background:rgba(255,255,255,.045);
+  font-size:.9rem;
+  font-weight:600;
+  letter-spacing:.02em;
+  transition:background .2s ease,border-color .2s ease,transform .2s ease;
+}
+.site-footer .page-nav a:hover{
+  color:#fff !important;
+  background:rgba(216,174,99,.18);
+  border-color:var(--gold) !important;
+  transform:translateY(-2px);
+}
+.site-footer .footer-support{
+  max-width:760px;
+  margin:0 auto;
+}
+.site-footer .footer-support h2{
+  margin:0 0 12px;
+  color:var(--gold) !important;
+  font-size:clamp(1.25rem,2.2vw,1.55rem);
+  letter-spacing:.035em;
+}
+.site-footer .footer-support p,
+.site-footer .footer-thanks{
+  max-width:720px;
+  margin:10px auto;
+  color:rgba(255,255,255,.88) !important;
+  font-size:.94rem;
+  line-height:1.8;
+}
+.site-footer .footer-donations{
+  display:flex;
+  justify-content:center;
+  gap:12px;
+  flex-wrap:wrap;
+  margin:22px auto;
+}
+.site-footer .footer-donations a{
+  display:inline-flex;
+  align-items:center;
+  justify-content:center;
+  min-height:42px;
+  padding:10px 20px;
+  color:#192b34 !important;
+  background:linear-gradient(135deg,#e8c987,#c99b4c);
+  border:1px solid rgba(255,255,255,.2);
+  border-radius:30px;
+  text-decoration:none;
+  font-size:.9rem;
+  font-weight:700;
+  box-shadow:0 5px 14px rgba(0,0,0,.16);
+  transition:transform .2s ease,filter .2s ease;
+}
+.site-footer .footer-donations a:hover{
+  transform:translateY(-2px);
+  filter:brightness(1.06);
+}
+.site-footer .footer-thanks{
+  margin-top:26px;
+  padding-top:22px;
+  border-top:1px solid rgba(255,255,255,.14);
+  font-style:italic;
+}
+.site-footer .footer-copy{
+  margin:18px auto 0;
+  color:rgba(255,255,255,.7) !important;
+  font-size:.82rem;
+  line-height:1.6;
+  letter-spacing:.025em;
+}
+.site-footer .footer-copy strong{
+  color:#f0d49b;
+}
+@media(max-width:768px){
+  .site-footer{
+    width:calc(100% - 30px);
+    margin:38px auto 18px !important;
+    padding:28px 18px 22px !important;
+    border-radius:0 0 12px 12px;
+  }
+  .site-footer .page-nav{gap:9px;margin-bottom:24px !important;padding-bottom:20px;}
+  .site-footer .page-nav a{font-size:.84rem;padding:8px 14px !important;}
+  .site-footer .footer-support p,.site-footer .footer-thanks{font-size:.88rem;line-height:1.75;}
+  .site-footer .footer-donations{gap:9px;margin:18px auto;}
+  .site-footer .footer-donations a{font-size:.84rem;padding:9px 15px;}
+}
+@media(max-width:420px){
+  .site-footer .footer-donations{flex-direction:column;align-items:stretch;max-width:260px;}
+  .site-footer .footer-donations a{width:100%;}
+}
+
+
+/* Refined shared footer styling. Content and navigation remain unchanged. */
+.site-footer{position:relative;isolation:isolate;overflow:hidden;width:min(1280px,calc(100% - 72px));margin:54px auto 28px!important;padding:clamp(28px,4vw,48px) clamp(20px,4vw,46px) 24px!important;color:#f8f4ec!important;text-align:center;background:linear-gradient(145deg,#1b3442 0%,#10232e 58%,#0c1b24 100%)!important;border:1px solid rgba(216,174,99,.5);border-top:4px solid var(--gold);border-radius:0 0 16px 16px;box-shadow:0 16px 38px rgba(0,0,0,.16)}
+.site-footer::before{content:"";position:absolute;z-index:-1;width:260px;height:260px;top:-190px;left:50%;transform:translateX(-50%);border:1px solid rgba(216,174,99,.18);border-radius:50%;box-shadow:0 0 0 22px rgba(216,174,99,.035),0 0 0 44px rgba(216,174,99,.025)}
+.site-footer .page-nav{display:flex;justify-content:center;align-items:center;gap:12px;flex-wrap:wrap;margin:0 auto 30px!important;padding-bottom:24px;border-bottom:1px solid rgba(255,255,255,.16)}
+.site-footer .page-nav a{display:inline-flex;align-items:center;justify-content:center;min-height:40px;padding:9px 18px!important;color:#fff!important;text-decoration:none;border:1px solid rgba(216,174,99,.55)!important;border-radius:30px!important;background:rgba(255,255,255,.045);font-size:.9rem;font-weight:600;letter-spacing:.02em;transition:background .2s,border-color .2s,transform .2s}
+.site-footer .page-nav a:hover{color:#fff!important;background:rgba(216,174,99,.18);border-color:var(--gold)!important;transform:translateY(-2px)}
+.site-footer .footer-support{max-width:760px;margin:0 auto}
+.site-footer .footer-support h2{margin:0 0 12px;color:var(--gold)!important;font-size:clamp(1.25rem,2.2vw,1.55rem);letter-spacing:.035em}
+.site-footer .footer-support p,.site-footer .footer-thanks{max-width:720px;margin:10px auto;color:rgba(255,255,255,.88)!important;font-size:.94rem;line-height:1.8}
+.site-footer .footer-donations{display:flex;justify-content:center;gap:12px;flex-wrap:wrap;margin:22px auto}
+.site-footer .footer-donations a{display:inline-flex;align-items:center;justify-content:center;min-height:42px;padding:10px 20px;color:#192b34!important;background:linear-gradient(135deg,#e8c987,#c99b4c);border:1px solid rgba(255,255,255,.2);border-radius:30px;text-decoration:none;font-size:.9rem;font-weight:700;box-shadow:0 5px 14px rgba(0,0,0,.16);transition:transform .2s,filter .2s}
+.site-footer .footer-donations a:hover{transform:translateY(-2px);filter:brightness(1.06)}
+.site-footer .footer-thanks{margin-top:26px;padding-top:22px;border-top:1px solid rgba(255,255,255,.14);font-style:italic}
+.site-footer .footer-copy{margin:18px auto 0;color:rgba(255,255,255,.7)!important;font-size:.82rem;line-height:1.6;letter-spacing:.025em}
+.site-footer .footer-copy strong{color:#f0d49b}
+@media(max-width:768px){.site-footer{width:calc(100% - 30px);margin:38px auto 18px!important;padding:28px 18px 22px!important;border-radius:0 0 12px 12px}.site-footer .page-nav{gap:9px;margin-bottom:24px!important;padding-bottom:20px}.site-footer .page-nav a{font-size:.84rem;padding:8px 14px!important}.site-footer .footer-support p,.site-footer .footer-thanks{font-size:.88rem;line-height:1.75}.site-footer .footer-donations{gap:9px;margin:18px auto}.site-footer .footer-donations a{font-size:.84rem;padding:9px 15px}}
+@media(max-width:420px){.site-footer .footer-donations{flex-direction:column;align-items:stretch;max-width:260px}.site-footer .footer-donations a{width:100%}}
+
+
+.welcome-actions{display:flex;justify-content:center;gap:12px;flex-wrap:wrap;margin:28px auto 0}.welcome-action{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:12px 22px;border:1px solid var(--navy);border-radius:28px;color:var(--navy);font-size:.92rem;font-weight:bold;text-decoration:none;transition:background .2s ease,color .2s ease,transform .2s ease}.welcome-action.primary{background:var(--navy);color:#fff}.welcome-action:hover{background:var(--gold);border-color:var(--gold);color:#fff;transform:translateY(-2px)}.welcome-action:focus-visible{outline:3px solid var(--gold);outline-offset:4px}
+</style><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="author" content="Bradley Hobbs"><meta name="description" content="Contact Bradley Hobbs about Hide Me Under Your Wings Lord."><title>Contact | Hide Me Under Your Wings Lord | Bradley Hobbs</title><style>:root{--bg:#f7f3ef;--panel:#152733;--fg:#3e3a35;--muted:#e1ddd6;--accent:#d8ae63}*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--fg);font-family:Georgia,serif;line-height:1.8;min-height:100vh;display:flex;flex-direction:column}header{padding:1rem clamp(1rem,5vw,4rem);background:var(--panel);border-bottom:1px solid var(--accent);display:flex;justify-content:space-between;align-items:center;gap:1rem;flex-wrap:wrap}header a{color:var(--fg);text-decoration:none}header .brand{font-weight:bold}header nav{display:flex;gap:1rem;flex-wrap:wrap;font:.9rem Arial,sans-serif}header nav a:hover{color:var(--accent)}main{width:min(850px,92%);margin:auto;padding:clamp(3rem,8vw,6rem) 0;flex:1}.eyebrow{font:700 .75rem Arial,sans-serif;letter-spacing:.16em;text-transform:uppercase;color:var(--accent)}h1{font-size:clamp(2.4rem,6vw,4rem);line-height:1.15;margin:.5rem 0 1rem}h2{font-size:1.5rem;color:var(--accent)}.sub{color:var(--muted);font-size:1.1rem}.panel{margin-top:2rem;padding:clamp(1.5rem,4vw,2.5rem);background:var(--panel);border:1px solid color-mix(in srgb,var(--accent) 40%,transparent);border-top:3px solid var(--accent)}.email{display:inline-block;margin:.5rem 0;padding:.9rem 1.25rem;border:1px solid var(--accent);color:var(--fg);text-decoration:none;overflow-wrap:anywhere}.email:hover{background:var(--accent);color:var(--bg)}footer{padding:1.5rem;text-align:center;background:var(--panel);border-top:1px solid var(--accent);color:var(--muted);font:.85rem Arial,sans-serif}a:focus-visible{outline:3px solid var(--accent);outline-offset:4px}@media(max-width:560px){header{align-items:flex-start}header nav{width:100%}}</style></head><body><header class="hero">
 
 <img
 src="F0C8E8F5-2649-4882-8FAF-25DF1C2D16BA.png"
